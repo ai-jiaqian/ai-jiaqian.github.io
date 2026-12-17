@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jiaqian Wang (王嘉乾) — Self-Evolving LLM Agents &amp; Systems</title>
+  <meta
+    name="description"
+    content="Academic & engineering homepage of Jiaqian Wang (王嘉乾), Ph.D. Student at Xidian University & Visiting Ph.D. Student at SJTU. Research on self-evolving LLM agents, episodic memory RL, NPU kernel optimization, and Text-to-SQL."
+  />
+  <meta property="og:title" content="Jiaqian Wang (王嘉乾)" />
+  <meta
+    property="og:description"
+    content="Self-Evolving LLM Agents, Episodic Memory & RL, NPU Kernel Optimization, and Text-to-SQL."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" id="brand-name" href="#top">Jiaqian Wang</a>
+      <div class="nav-wrap">
+        <nav class="nav-links" aria-label="Primary">
+          <a id="nav-about" href="#top">About</a>
+          <a id="nav-news" href="#news">News</a>
+          <a id="nav-publications" href="#publications">Publications</a>
+          <a id="nav-systems" href="#systems">Systems</a>
+          <a id="nav-honors" href="#honors">Honors &amp; Bio</a>
+        </nav>
+        <div class="header-controls">
+          <button type="button" class="pill-btn" id="lang-toggle" title="Switch language">中文</button>
+          <button type="button" class="pill-btn icon-btn" id="theme-toggle" aria-label="Toggle theme"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- Hero / Bio -->
+    <section class="hero" aria-label="Introduction">
+      <div>
+        <div class="hero-name-row">
+          <h1 class="hero-name" id="hero-name">Jiaqian Wang</h1>
+          <span class="hero-name-sub" id="hero-name-sub">王嘉乾</span>
+        </div>
+        <ul class="role-list" id="hero-roles"></ul>
+        <p class="hero-bio" id="hero-bio"></p>
+        <p class="hero-open" id="hero-open"></p>
+        <div class="tag-row" id="hero-tags"></div>
+        <div class="action-row" id="hero-actions"></div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="portrait-frame">
+          <img src="assets/avatar.jpg" alt="Jiaqian Wang portrait" />
+        </div>
+        <span class="location-chip" id="hero-location">Xi'an / Shanghai</span>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section class="section" id="news">
+      <div class="section-head">
+        <h2 class="section-title" id="news-heading">News</h2>
+      </div>
+      <ul class="news-list" id="news-list"></ul>
+    </section>
+
+    <!-- Publications -->
+    <section class="section" id="publications">
+      <div class="section-head">
+        <h2 class="section-title" id="pub-heading">Selected Publications &amp; Preprints</h2>
+        <div class="filter-group" id="pub-filters" role="tablist"></div>
+      </div>
+      <p class="pub-note" id="pub-note"></p>
+      <div class="pub-list" id="pub-list"></div>
+    </section>
+
+    <!-- Systems & Industry -->
+    <section class="section" id="systems">
+      <div class="section-head">
+        <h2 class="section-title" id="systems-heading">Systems, Products &amp; Industry Collaboration</h2>
+      </div>
+      <div class="systems-grid" id="systems-grid"></div>
+    </section>
+
+    <!-- Honors, Grants & Education -->
+    <section class="section" id="honors">
+      <div class="two-col">
+        <div>
+          <div class="sub-block">
+            <h2 class="sub-heading" id="edu-heading">Education</h2>
+            <ul class="timeline" id="edu-list"></ul>
+          </div>
+          <div class="sub-block">
+            <h2 class="sub-heading" id="grants-heading">Grants &amp; Funding</h2>
+            <ul class="timeline" id="grants-list"></ul>
+          </div>
+        </div>
+        <div>
+          <h2 class="sub-heading" id="honors-heading">Honors &amp; Talks</h2>
+          <ul class="timeline" id="honors-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span id="footer-text"></span>
+    <span>ai-jiaqian.github.io</span>
+  </footer>
+
+  <!-- BibTeX Modal -->
+  <div class="modal-backdrop" id="bib-modal" role="dialog" aria-modal="true" aria-labelledby="bib-modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 class="modal-title" id="bib-modal-title">BibTeX</h3>
+      </div>
+      <pre class="bibtex-pre" id="bib-code"></pre>
+      <div class="modal-actions">
+        <button type="button" class="pill-btn" id="bib-close-btn">Close</button>
+        <button type="button" class="pill-btn" id="bib-copy-btn">Copy BibTeX</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
