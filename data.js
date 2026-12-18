@@ -120,6 +120,11 @@ window.SITE_DATA = {
   news: [
     {
       date: "2026.12",
+      en: "<strong>MemQ</strong> (our MemRL follow-up on provenance-DAG credit assignment) accepted to <strong>ICLR 2027</strong>!",
+      zh: "MemRL 系列续作 <strong>MemQ</strong> 被 <strong>ICLR 2027</strong> 录用！"
+    },
+    {
+      date: "2026.12",
       en: "Presented <strong>MemRL</strong> at <strong>NeurIPS 2026</strong> in Sydney. Leading our memory-driven kernel optimization collaboration with HiSilicon toward its upcoming preprint release.",
       zh: "赴悉尼参加 <strong>NeurIPS 2026</strong> 并展示 <strong>MemRL</strong>；负责的华为海思底层算子优化合作项目进入收尾与论文撰写阶段。"
     },
@@ -183,6 +188,39 @@ window.SITE_DATA = {
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
   year      = {2026},
   eprint    = {2601.03192},
+  archivePrefix = {arXiv}
+}`
+    },
+    {
+      id: "memq",
+      category: "published",
+      highlight: true,
+      venueBadge: "ICLR 2027",
+      venueTone: "accepted",
+      year: "2027",
+      title: "MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs",
+      authorsHtml: {
+        en: "Junwei Liao, Haoting Shi, Ruiwen Zhou, <strong>Jiaqian Wang</strong>, Shengtao Zhang, Wei Zhang, Ying Wen, Zhiyu Li, Feiyu Xiong, Bo Tang, Weinan Zhang, Muning Wen",
+        zh: "Junwei Liao, Haoting Shi, Ruiwen Zhou, <strong>王嘉乾</strong>, Shengtao Zhang, Wei Zhang, Ying Wen, Zhiyu Li, Feiyu Xiong, Bo Tang, Weinan Zhang, Muning Wen"
+      },
+      summary: {
+        en: "Extends MemRL's single-step episodic memory Q-values to multi-step TD(λ) eligibility-trace credit assignment over provenance DAGs under an Exogenous-Context MDP, improving average held-out (+2.53pp), final runtime (+4.23pp), and cumulative (+2.13pp) success rates across five agentic and code benchmarks.",
+        zh: "将 MemRL 的单步情景记忆 Q 值扩展为经验溯源有向无环图（Provenance DAG）上的多步 TD(λ) 资格迹信用传播，并在外生上下文 MDP 框架下统一建模，在 5 个交互、代码生成与智能体基准上相对最强基线分别提升平均泛化成功率 +2.53pp、终局运行成功率 +4.23pp、累计成功率 +2.13pp。"
+      },
+      metrics: {
+        en: ["+4.23pp Runtime SR", "+2.53pp Held-Out", "Provenance DAG"],
+        zh: ["终局成功率 +4.23pp", "泛化 +2.53pp", "溯源 DAG"]
+      },
+      links: [
+        { label: "arXiv", url: "https://arxiv.org/abs/2605.08374" },
+        { label: "Code", url: "https://github.com/jwliao-ai/MemQ" }
+      ],
+      bibtex: `@inproceedings{liao2027memq,
+  title     = {MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs},
+  author    = {Liao, Junwei and Shi, Haoting and Zhou, Ruiwen and Wang, Jiaqian and Zhang, Shengtao and Zhang, Wei and Wen, Ying and Li, Zhiyu and Xiong, Feiyu and Tang, Bo and Zhang, Weinan and Wen, Muning},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  eprint    = {2605.08374},
   archivePrefix = {arXiv}
 }`
     },
@@ -279,36 +317,6 @@ window.SITE_DATA = {
   title   = {EGRefine: An Execution-Grounded Optimization Framework for Text-to-SQL Schema Refinement},
   author  = {Wang, Jiaqian and Qi, Yutao and Hou, Wenjin and Pang, Yu and Yang, Rui},
   journal = {arXiv preprint arXiv:2605.00628},
-  year    = {2026}
-}`
-    },
-    {
-      id: "memq",
-      category: "preprint",
-      highlight: false,
-      venueBadge: "arXiv 2026",
-      venueTone: "preprint",
-      year: "2026",
-      title: "MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs",
-      authorsHtml: {
-        en: "4th Author · <strong>Jiaqian Wang</strong> (Contributing Author)",
-        zh: "第四作者 · <strong>王嘉乾</strong>（参与作者）"
-      },
-      summary: {
-        en: "Extends single-step episodic memory Q-values to multi-step TD(λ) credit assignment over provenance DAGs via an Exogenous-Context MDP, achieving state-of-the-art results across six agent benchmarks with +5.7pp gains on deep multi-step chains.",
-        zh: "将 MemRL 的单步记忆 Q 值扩展为经验溯源有向无环图（Provenance DAG）上的多步 TD(λ) 信用传播，解决情景记忆长链归因难题，在 6 个智能体基准取得最优结果（深链多步任务 +5.7pp）。"
-      },
-      metrics: {
-        en: ["+5.7pp Deep-Chain", "6 Benchmarks SOTA"],
-        zh: ["深链任务 +5.7pp", "6 基准最优"]
-      },
-      links: [
-        { label: "arXiv", url: "https://arxiv.org/abs/2605.08374" }
-      ],
-      bibtex: `@article{memq2026,
-  title   = {MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs},
-  author  = {Wang, Jiaqian and others},
-  journal = {arXiv preprint arXiv:2605.08374},
   year    = {2026}
 }`
     },
