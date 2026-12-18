@@ -120,8 +120,8 @@ window.SITE_DATA = {
   news: [
     {
       date: "2026.12",
-      en: "<strong>MemQ</strong> (our MemRL follow-up on provenance-DAG credit assignment) accepted to <strong>ICLR 2027</strong>!",
-      zh: "MemRL 系列续作 <strong>MemQ</strong> 被 <strong>ICLR 2027</strong> 录用！"
+      en: "<strong>MemQ</strong> accepted to <strong>ICLR 2027</strong>.",
+      zh: "<strong>MemQ</strong> 被 <strong>ICLR 2027</strong> 录用。"
     },
     {
       date: "2026.12",
